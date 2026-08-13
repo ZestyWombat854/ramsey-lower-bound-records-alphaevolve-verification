@@ -1,0 +1,21 @@
+name: Re-verify all nine witnesses
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  checker-b:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Self-test (22 hand-verifiable cases)
+        run: python3 code/independent_checker/checker.py --selftest
+      - name: Verify all nine witnesses
+        run: |
+          python3 code/independent_checker/checker.py --all source out
+          grep -c "PASS" out/summary.log.txt
+          ! grep -q "MISMATCH\|FAIL" out/summary.log.txt
