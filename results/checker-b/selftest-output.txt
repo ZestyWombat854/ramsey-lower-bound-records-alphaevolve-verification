@@ -1,0 +1,25 @@
+Self-tests on small hand-verifiable graphs:
+  [ok] K3 has a 3-clique
+  [ok] K3 has no 4-clique (n<target)
+  [ok] K5 has a 5-clique
+  [ok] K5 has no 6-clique (n<target)
+  [ok] empty(6) has no 2-clique
+  [ok] complement of empty(6) has a 6-clique
+  [ok] C5 has no 3-clique (triangle-free)
+  [ok] C5 has a 2-clique
+  [ok] complement(C5) has no 3-clique (alpha(C5)=2)
+  [ok] complement(C5) has a 2-clique (alpha(C5)>=2)
+  [ok] Petersen has no 3-clique (triangle-free)
+  [ok] Petersen has a 2-clique
+  [ok] complement(Petersen) has no 5-clique (alpha(Petersen)=4)
+  [ok] complement(Petersen) has a 4-clique (alpha(Petersen)=4)
+  [ok] planted K5 in empty(8): finds a 5-clique
+  [ok] planted K5 in empty(8): no 6-clique
+  [ok] validate_matrix catches non-zero diagonal
+  [ok] validate_matrix catches asymmetry
+  [ok] validate_matrix catches non-binary entries
+  [ok] validate_matrix passes a clean matrix
+  [ok] parse_matrix rejects non-square token count
+  [ok] parse_matrix parses a clean 3x3
+
+SELF-TEST RESULT: all checks passed

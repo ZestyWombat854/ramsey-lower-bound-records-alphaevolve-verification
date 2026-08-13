@@ -1,0 +1,13 @@
+=== R4_19_ge219.txt ===
+path: source/R4_19_ge219.txt
+claimed: r=4, s=19, expected_n=218 (claimed bound R(4,19) >= 219)
+parsed OK: n_actual=218
+structure OK: square, all entries in {0,1}, zero diagonal, symmetric
+searching for a 4-clique in G ...
+  r-clique search took 0.011s
+no 4-clique found (clique number of G is < 4)
+searching for a 19-clique in complement(G) (= independent set of size 19 in G) ...
+  independent-set search took 80.496s
+no independent set of size 19 found (independence number of G is < 19)
+PASS: R(4,19) >= 218+1 = 219 confirmed for this witness
+elapsed: 80.511s

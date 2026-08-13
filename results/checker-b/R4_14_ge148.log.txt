@@ -1,0 +1,13 @@
+=== R4_14_ge148.txt ===
+path: source/R4_14_ge148.txt
+claimed: r=4, s=14, expected_n=147 (claimed bound R(4,14) >= 148)
+parsed OK: n_actual=147
+structure OK: square, all entries in {0,1}, zero diagonal, symmetric
+searching for a 4-clique in G ...
+  r-clique search took 0.004s
+no 4-clique found (clique number of G is < 4)
+searching for a 14-clique in complement(G) (= independent set of size 14 in G) ...
+  independent-set search took 3.863s
+no independent set of size 14 found (independence number of G is < 14)
+PASS: R(4,14) >= 147+1 = 148 confirmed for this witness
+elapsed: 3.869s

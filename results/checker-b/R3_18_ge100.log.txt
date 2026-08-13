@@ -1,0 +1,13 @@
+=== R3_18_ge100.txt ===
+path: source/R3_18_ge100.txt
+claimed: r=3, s=18, expected_n=99 (claimed bound R(3,18) >= 100)
+parsed OK: n_actual=99
+structure OK: square, all entries in {0,1}, zero diagonal, symmetric
+searching for a 3-clique in G ...
+  r-clique search took 0.000s
+no 3-clique found (clique number of G is < 3)
+searching for a 18-clique in complement(G) (= independent set of size 18 in G) ...
+  independent-set search took 4.536s
+no independent set of size 18 found (independence number of G is < 18)
+PASS: R(3,18) >= 99+1 = 100 confirmed for this witness
+elapsed: 4.537s

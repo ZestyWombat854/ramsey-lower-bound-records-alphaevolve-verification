@@ -1,0 +1,7 @@
+=== R3_13_ge61.txt : R(3,13) >= 61 ===
+wrote data/alphaevolve/R3_13-witness.txt: n=60 k=2 sizes=[3, 13]
+VERIFIED: n=60 k=2 sizes=[3, 13] — no monochromatic K_(m_c) in any color; witness proves R(3, 13) > 60
+
+=== R3_18_ge100.txt : R(3,18) >= 100 ===
+wrote data/alphaevolve/R3_18-witness.txt: n=99 k=2 sizes=[3, 18]
+VERIFIED: n=99 k=2 sizes=[3, 18] — no monochromatic K_(m_c) in any color; witness proves R(3, 18) > 99

@@ -1,0 +1,22 @@
+=== Hygiene check: staging/alphaevolve-post ===
+files scanned:
+  code/convert_alphaevolve.py
+  code/verify_witness.py
+  code/independent_checker/checker.py
+
+-- escape-hatch tokens (sorry/admit/axiom/native_decide) --
+occurrences: 0
+
+-- unsafe dynamic execution (eval(/exec() --
+occurrences: 0
+
+-- network imports (checkers must run fully offline on local files) --
+occurrences: 0
+
+-- hardcoded absolute paths from the producing machine (/Users, /home) --
+occurrences: 0
+
+-- stub/placeholder markers (TODO/FIXME/not implemented) --
+occurrences: 0
+
+=== HYGIENE CLEAN: 0 occurrences of the usual escape hatches across 3 files ===

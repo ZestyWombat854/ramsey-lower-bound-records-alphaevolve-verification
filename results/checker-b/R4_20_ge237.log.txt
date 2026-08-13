@@ -1,0 +1,13 @@
+=== R4_20_ge237.txt ===
+path: source/R4_20_ge237.txt
+claimed: r=4, s=20, expected_n=236 (claimed bound R(4,20) >= 237)
+parsed OK: n_actual=236
+structure OK: square, all entries in {0,1}, zero diagonal, symmetric
+searching for a 4-clique in G ...
+  r-clique search took 0.015s
+no 4-clique found (clique number of G is < 4)
+searching for a 20-clique in complement(G) (= independent set of size 20 in G) ...
+  independent-set search took 63.536s
+no independent set of size 20 found (independence number of G is < 20)
+PASS: R(4,20) >= 236+1 = 237 confirmed for this witness
+elapsed: 63.557s

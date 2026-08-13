@@ -1,0 +1,13 @@
+=== R3_13_ge61.txt ===
+path: source/R3_13_ge61.txt
+claimed: r=3, s=13, expected_n=60 (claimed bound R(3,13) >= 61)
+parsed OK: n_actual=60
+structure OK: square, all entries in {0,1}, zero diagonal, symmetric
+searching for a 3-clique in G ...
+  r-clique search took 0.000s
+no 3-clique found (clique number of G is < 3)
+searching for a 13-clique in complement(G) (= independent set of size 13 in G) ...
+  independent-set search took 0.057s
+no independent set of size 13 found (independence number of G is < 13)
+PASS: R(3,13) >= 60+1 = 61 confirmed for this witness
+elapsed: 0.058s

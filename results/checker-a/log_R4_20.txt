@@ -1,0 +1,4 @@
+=== R4_20_ge237.txt : R(4,20) >= 237 === (start 18:17:59)
+wrote data/alphaevolve/R4_20-witness.txt: n=236 k=2 sizes=[4, 20]
+VERIFIED: n=236 k=2 sizes=[4, 20] — no monochromatic K_(m_c) in any color; witness proves R(4, 20) > 236
+=== done 12:42:48 ===
